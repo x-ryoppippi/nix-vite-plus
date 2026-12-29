@@ -7,7 +7,7 @@ i'm too lazy to manage all dependencies. just download binary and execute it.
 ## Run directly
 
 ```sh
-nix run github:ryoppippi/nix-vite-plus -- --help
+nix run github:x-ryoppippi/nix-vite-plus -- --help
 ```
 
 ## Use as a package
@@ -16,7 +16,7 @@ nix run github:ryoppippi/nix-vite-plus -- --help
 {
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-    nix-vite-plus.url = "github:ryoppippi/nix-vite-plus";
+    nix-vite-plus.url = "github:x-ryoppippi/nix-vite-plus";
   };
 
   outputs = { nixpkgs, nix-vite-plus, ... }:
@@ -38,7 +38,7 @@ nix run github:ryoppippi/nix-vite-plus -- --help
 {
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-    nix-vite-plus.url = "github:ryoppippi/nix-vite-plus";
+    nix-vite-plus.url = "github:x-ryoppippi/nix-vite-plus";
   };
 
   outputs = { nixpkgs, nix-vite-plus, ... }:
@@ -56,3 +56,20 @@ nix run github:ryoppippi/nix-vite-plus -- --help
     };
 }
 ```
+
+## Sponsors
+
+<p align="center">
+    <a href="https://github.com/sponsors/ryoppippi">
+        <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/x-ryoppippi/.github/main/sponsors/sponsors.dark.svg">
+            <img src="https://raw.githubusercontent.com/x-ryoppippi/.github/main/sponsors/sponsors.svg" alt="Sponsors">
+        </picture>
+    </a>
+</p>
+
+<p align="center">
+    <a href="https://coderabbit.link/ryoppippi">CodeRabbit</a> ·
+    <a href="https://blacksmith.sh">Blacksmith</a> ·
+    <a href="https://github.com/sponsors/ryoppippi">Sponsor ryoppippi</a>
+</p>
